@@ -29,6 +29,14 @@ cargo clippy --all-targets --all-features -- -D warnings
 cargo test --all-targets
 ```
 
+## Documentation
+
+See the full **[User Guide](docs/README.md)** for detailed documentation on:
+- [Getting Started](docs/getting-started.md)
+- [MVC, Routing & Lifecycle](docs/mvc-and-routing.md)
+- [Database Reference](docs/database.md)
+- [Libraries & Helpers Reference](docs/libraries-and-helpers.md)
+
 ## License
 
 Licensed under the [MIT License](LICENSE).
