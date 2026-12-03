@@ -1,0 +1,23 @@
+[package]
+name = "codeigniter-rs"
+version = "0.1.0"
+edition = "2024"
+description = "CodeIgniter 3 web framework faithfully rebuilt in pure Rust with Actix Web and Askama."
+license = "MIT"
+readme = "README.md"
+keywords = ["codeigniter", "web-framework", "mvc", "actix-web", "rustigniter"]
+categories = ["web-programming::http-server"]
+
+[dependencies]
+actix-web = "4.11"
+aes-gcm = "0.10"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+askama = "0.14"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_urlencoded = "0.7"
+url = "2"
+rusqlite = { version = "0.37", features = ["bundled"] }
+mysql = "25"
+postgres = "0.19"
+uuid = { version = "1", features = ["v4"] }
