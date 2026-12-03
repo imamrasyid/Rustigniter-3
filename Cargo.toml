@@ -5,6 +5,7 @@ edition = "2024"
 description = "CodeIgniter 3 web framework faithfully rebuilt in pure Rust with Actix Web and Askama."
 license = "MIT"
 readme = "README.md"
+repository = "https://github.com/imamrasyid/Rustigniter-3"
 keywords = ["codeigniter", "web-framework", "mvc", "actix-web", "rustigniter"]
 categories = ["web-programming::http-server"]
 
